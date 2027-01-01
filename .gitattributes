@@ -1,0 +1,5 @@
+# Preserve the exact bytes of hash-pinned upstream resources across checkouts.
+/src/tilkit/resources/dictionary.csv -text
+/scripts/upstream/en.xml -text
+/scripts/upstream/ky.xml -text
+/scripts/upstream/ru.xml -text
