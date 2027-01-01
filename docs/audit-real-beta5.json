@@ -1,0 +1,86 @@
+{
+  "ud": {
+    "train": {
+      "rows": 1308,
+      "primary_predictions": {
+        "ky": 1291,
+        "uncertain": 17
+      },
+      "translation_predictions": {},
+      "rows_dropped": 0,
+      "note": "predictions, not human-reviewed correctness; no filtering performed"
+    },
+    "test": {
+      "rows": 1222,
+      "primary_predictions": {
+        "ky": 1187,
+        "uncertain": 35
+      },
+      "translation_predictions": {},
+      "rows_dropped": 0,
+      "note": "predictions, not human-reviewed correctness; no filtering performed"
+    },
+    "train-candidate": {
+      "rows": 1207,
+      "primary_predictions": {
+        "ky": 1190,
+        "uncertain": 17
+      },
+      "translation_predictions": {},
+      "rows_dropped": 0,
+      "note": "predictions, not human-reviewed correctness; no filtering performed"
+    },
+    "test-candidate": {
+      "rows": 1211,
+      "primary_predictions": {
+        "ky": 1177,
+        "uncertain": 34
+      },
+      "translation_predictions": {},
+      "rows_dropped": 0,
+      "note": "predictions, not human-reviewed correctness; no filtering performed"
+    }
+  },
+  "tatoeba": {
+    "en": {
+      "rows": 208,
+      "primary_predictions": {
+        "ky": 191,
+        "uncertain": 17
+      },
+      "translation_predictions": {
+        "en": 206,
+        "uncertain": 2
+      },
+      "rows_dropped": 0,
+      "note": "predictions, not human-reviewed correctness; no filtering performed"
+    },
+    "ru": {
+      "rows": 57,
+      "primary_predictions": {
+        "uncertain": 8,
+        "ky": 49
+      },
+      "translation_predictions": {
+        "ru": 51,
+        "uncertain": 6
+      },
+      "rows_dropped": 0,
+      "note": "predictions, not human-reviewed correctness; no filtering performed"
+    }
+  },
+  "manas": {
+    "rows": 124604,
+    "primary_predictions": {
+      "ky": 96019,
+      "uncertain": 27870,
+      "ru": 551,
+      "kk": 26,
+      "en": 16,
+      "other": 122
+    },
+    "translation_predictions": {},
+    "rows_dropped": 0,
+    "note": "predictions, not human-reviewed correctness; no filtering performed"
+  }
+}

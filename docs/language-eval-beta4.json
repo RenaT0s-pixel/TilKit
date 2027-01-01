@@ -1,0 +1,27 @@
+{
+  "rows": 200,
+  "matrix": {
+    "ky": {
+      "ky": 97,
+      "uncertain": 3
+    },
+    "ru": {
+      "ru": 50
+    },
+    "kk": {
+      "kk": 29,
+      "uncertain": 1
+    },
+    "en": {
+      "en": 20
+    }
+  },
+  "accuracy": 0.98,
+  "ky_recall": 0.97,
+  "ky_precision": 1.0,
+  "ky_as_ru_fraction": 0.0,
+  "ky_retained_default": 100,
+  "ky_retained_strict": 97,
+  "all_retained_default": 101,
+  "all_retained_strict": 97
+}

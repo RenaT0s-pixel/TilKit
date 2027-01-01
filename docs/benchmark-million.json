@@ -1,0 +1,42 @@
+{
+  "schema_version": "2",
+  "tilkit_version": "0.1.0b3",
+  "input_rows": 1000000,
+  "processed_rows": 1000000,
+  "invalid_rows": 0,
+  "changed_rows": 0,
+  "flagged_rows": 0,
+  "empty_rows": 0,
+  "duplicate_groups": 1000,
+  "duplicate_candidates": 999000,
+  "near_duplicate_groups": 0,
+  "protected_duplicates": 0,
+  "removed_rows": 999000,
+  "output_rows": 1000,
+  "settings": {
+    "normalize_nfc": true,
+    "collapse_spaces": true,
+    "drop_empty": false,
+    "drop_duplicates": true,
+    "drop_conflicting_duplicates": false,
+    "compare_fields": null,
+    "fix_homoglyphs": false,
+    "language_filter": null,
+    "skip_invalid": false,
+    "strip_html": false,
+    "mask_pii": false,
+    "min_chars": null,
+    "max_chars": null,
+    "min_words": null,
+    "near_duplicates": false,
+    "normalize_newlines": true
+  },
+  "text_column": "text",
+  "metadata_field": "_tilkit",
+  "compare_fields_used": [
+    "source"
+  ],
+  "ignored_identifier_fields": [
+    "id"
+  ]
+}

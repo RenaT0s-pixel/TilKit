@@ -1,0 +1,14 @@
+{
+  "release": "48",
+  "source": "https://github.com/unicode-org/cldr/tree/release-48/common/annotations",
+  "license": "Unicode-3.0",
+  "git_blob_shas": {
+    "ky": "0cee27ebbc718ce3bfd9888c99cbc6e5bae06ccb",
+    "ru": "0a02b2568b341027c15283b735e4930be1fa1740",
+    "en": "fbf0e693ebafbae2dedf90f97b7ad141769941d9"
+  },
+  "matched_tts": 1966,
+  "added_tts": 1966,
+  "total": 2489,
+  "limitations": "Short names for symbols; not independently reviewed translations."
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TilKit Studio</title><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="mark">T<span>·</span></div><div><strong>TilKit</strong><small id="studio-version">Studio</small></div></div>
+  <nav aria-label="Navigation">
+    <button class="nav active" data-page="clean" aria-current="page"><span class="navicon">▤</span><span data-i="nav_clean">Очистка и аудит</span></button>
+    <button class="nav" data-page="dictionary"><span class="navicon">文</span><span data-i="nav_dictionary">Словарь</span></button>
+    <button class="nav" data-page="docs"><span class="navicon">≡</span><span data-i="nav_docs">Документация</span></button>
+  </nav>
+  <div class="sidebar-foot"><span class="live-dot"></span><span data-i="local">Локальная обработка</span><small>MIT · Open Source</small></div>
+</aside>
+<main>
+<header class="topbar"><div class="breadcrumb">TilKit Studio <span>/</span> <span id="breadcrumb">Очистка и аудит</span></div><label class="sr-only" for="locale">Language</label><select id="locale" class="language"><option value="ru">RU</option><option value="ky">KY</option><option value="en">EN</option></select></header>
+<section id="clean" class="page active">
+  <div class="heading"><div><h1 data-i="clean_title">Очистка текста</h1><p data-i="clean_desc">Удалите лишние пробелы и повторы, не меняя смысл.</p></div><button id="example" class="secondary" data-i="example">Загрузить пример</button></div>
+  <div class="start-guide">
+  <div><span class="step-dot">1</span><span data-i="guide1">Вставьте текст или файл</span></div>
+  <div><span class="step-dot">2</span><span data-i="guide2">Обработайте данные</span></div>
+  <div><span class="step-dot">3</span><span data-i="guide3">Проверьте и скачайте</span></div>
+</div>
+<div class="layout">
+    <div class="panel input-panel">
+      <h2 data-i="input">1. Исходный текст</h2>
+      <div class="tabs"><button data-mode="text" class="tab active" data-i="paste">Вставить текст</button><button data-mode="file" class="tab" data-i="upload">Загрузить файл</button></div>
+      <div id="paste-mode"><label for="input-text" class="sr-only" data-i="paste">Вставить текст</label><textarea id="input-text" rows="8" placeholder="Мен кыргыз тилин үйрөнөм."></textarea><div class="small muted" data-i="one_line">Одна строка = одна запись.</div></div>
+      <div id="file-mode" hidden><label class="uploadbox" for="input-file"><strong data-i="pick_file">Выберите файл</strong><small>TXT · CSV · JSONL / 10 MiB</small><input id="input-file" type="file" accept=".txt,.csv,.jsonl"></label><p id="file-info" class="small muted"></p><label for="delimiter" data-i="delimiter">Разделитель CSV</label><select id="delimiter"><option value="auto">Auto</option><option value=",">,</option><option value=";">;</option><option value="&#9;">Tab</option></select><label for="encoding" data-i="encoding">Кодировка</label><select id="encoding"><option value="utf-8">UTF-8</option><option value="cp1251">Windows-1251</option></select><label for="text-column" data-i="text_field">Поле текста</label><select id="text-column"><option value="text">text</option></select></div>
+      <div id="input-error" role="alert" class="error" hidden></div>
+    </div>
+    <div class="panel settings">
+      <h2 data-i="settings">2. Настройки очистки</h2>
+      <label class="check"><input type="checkbox" id="nfc" checked><span><strong data-i="nfc">Unicode NFC</strong><small data-i="nfc_desc">Стандартная форма символов</small></span></label>
+      <label class="check"><input type="checkbox" id="spaces" checked><span><strong data-i="spaces">Лишние пробелы</strong><small data-i="spaces_desc">Нормализация горизонтальных пробелов</small></span></label>
+      <label class="check"><input type="checkbox" id="drop-duplicates" checked><span><strong data-i="dedup">Удалять дубликаты</strong><small data-i="dedup_desc">Только точные совпадения; разные метаданные защищены</small></span></label>
+      <label class="check"><input type="checkbox" id="drop-empty"><span><strong data-i="empty">Исключать пустые записи</strong><small data-i="empty_desc">По умолчанию сохраняются</small></span></label>
+      <details class="advanced"><summary data-i="advanced">Дополнительные настройки</summary>
+<label class="check compact"><input type="checkbox" id="drop-conflicting"><span data-i="conflict_opt">Разрешить удаление одинакового текста с разными метаданными (может удалить уникальные сведения)</span></label>
+<label class="check compact"><input type="checkbox" id="newlines" checked><span data-i="normalize_newlines">Нормализовать переносы строк</span></label><label class="check compact"><input type="checkbox" id="infer-identifiers"><span data-i="infer_identifiers">Игнорировать предложенные ID (риск потери метаданных)</span></label><label for="compare-fields" data-i="compare_fields">Сравнивать поля</label><input id="compare-fields" placeholder="auto / none / source,category" aria-label="Compare fields">
+<label class="check compact"><input type="checkbox" id="fix-homoglyphs"><span data-i="fix_homoglyphs">Исправлять однозначные гомоглифы</span></label>
+<label class="check compact"><input type="checkbox" id="skip-invalid"><span data-i="skip_invalid">Пропускать битые записи</span></label>
+<label for="language-filter" data-i="language_filter">Фильтр языка</label><select id="language-filter"><option value="" data-i="all_languages">Все</option><option value="ky">KY</option><option value="ru">RU</option><option value="kk">KK</option><option value="uz">UZ</option><option value="en">EN</option><option value="other" data-i="language_other">Другой</option><option value="uncertain" data-i="language_uncertain">Неуверенно</option></select>
+<label class="check compact"><input type="checkbox" id="language-filter-strict"><span data-i="language_filter_strict">Строгий фильтр (удалять неопределённый язык)</span></label>
+<label class="check compact"><input type="checkbox" id="strip-html"><span data-i="strip_html">Удалять HTML</span></label>
+<label class="check compact"><input type="checkbox" id="mask-pii"><span data-i="mask_pii">Маскировать email, URL, телефоны</span></label>
+<label for="min-chars" data-i="min_chars">Мин. символов</label><input type="number" min="0" id="min-chars">
+<label for="max-chars" data-i="max_chars">Макс. символов</label><input type="number" min="0" id="max-chars">
+<label for="min-words" data-i="min_words">Мин. слов</label><input type="number" min="0" id="min-words">
+<label class="check compact"><input type="checkbox" id="near-duplicates"><span data-i="near_duplicates">Показывать почти-дубли</span></label>
+</details><div class="notice" data-i="warning">Орфография, кыргызские буквы и пунктуация не изменяются автоматически.</div>
+      <button id="process" class="primary full" data-i="process">Обработать данные</button>
+    </div>
+  </div>
+  <section class="result" id="result" hidden aria-live="polite">
+    <div class="heading result-heading"><div><h2 data-i="results">3. Результат</h2><p data-i="preview_note">Первые 100 записей. Статистика учитывает весь файл.</p></div><span class="tag" data-i="done">Обработано</span></div>
+    <div id="metrics" class="metrics"></div><div class="result-summary" id="result-summary" aria-live="polite"></div>
+<div class="comparison"><div><label data-i="original">Исходный текст</label><pre id="before-text" class="compare-text"></pre></div><div><label data-i="cleaned_text">Готовый текст</label><pre id="after-text" class="compare-text clean"></pre></div></div>
+    <div class="panel result-panel"><div class="table-head"><h2 data-i="preview">Предпросмотр</h2><span class="small muted" id="preview-count"></span><label for="show-info" class="check compact"><input type="checkbox" id="show-info"><span data-i="show_info">Показывать информационные флаги</span></label></div><div class="table-scroll"><table><thead><tr><th>#</th><th data-i="original">Исходный текст</th><th data-i="normalized">Нормализовано</th><th data-i="status">Статус</th></tr></thead><tbody id="preview"></tbody></table></div><div class="empty" id="no-rows" hidden data-i="no_rows">Нет записей</div></div>
+    <div class="panel" id="identifiers-panel" hidden><h2 data-i="identifier_candidates">Предполагаемые поля ID</h2><p class="small muted" id="identifier-details"></p></div><div class="panel" id="near-panel" hidden><h2 data-i="near_duplicates">Почти-дубли</h2><pre id="near-groups" class="compare-text"></pre></div><div class="panel" id="invalid-panel" hidden><h2 data-i="invalid_rows">Битые записи</h2><pre id="invalid-details" class="compare-text"></pre></div><div class="panel export-panel"><h2 data-i="export">Экспорт данных</h2><div class="export-row"><label for="export-format" data-i="format">Формат</label><select id="export-format"><option value="jsonl">JSONL</option><option value="csv">CSV</option><option value="txt">TXT</option></select><button id="download" class="primary" data-i="download">Скачать датасет</button><button id="report-download" class="secondary" data-i="report">JSON-отчёт</button></div><label for="export-mode" data-i="export_mode">Режим экспорта</label><select id="export-mode"><option value="annotated" data-i="annotated">Исходный + метаданные</option><option value="clean" data-i="clean_mode">Очищенный без метаданных</option></select><label class="check compact" id="bom-option" hidden><input id="bom" type="checkbox" checked><span data-i="bom">CSV с BOM для Excel</span></label><label class="check compact" id="keep-pii-option" hidden><input type="checkbox" id="keep-original-pii"><span data-i="keep_pii">Разрешить экспорт исходных персональных данных</span></label><p id="pii-warning" class="notice" hidden data-i="pii_warning">Внимание: исходные персональные данные сохранятся!</p><button id="split-download" class="secondary" data-i="split">Train / val / test (ZIP, 80/10/10)</button><p class="small muted" data-i="pii_notice">При маскировке по умолчанию используется очищенный экспорт. Проверьте данные перед публикацией.</p><label class="check compact" id="safe-option" hidden><input id="spreadsheet-safe" type="checkbox" checked><span data-i="csvsafe">CSV: защита от формул (изменяет опасные значения)</span></label><div id="export-error" class="error" role="alert" hidden></div></div>
+  </section>
+</section>
+<section id="dictionary" class="page" hidden>
+  <div class="heading"><div><h1 data-i="dictionary_title">Словарь KY · RU · EN</h1><p data-i="dictionary_desc">Поиск по лицензированным языковым данным и собственным CSV-наборам.</p></div></div>
+  <div class="panel"><div class="dict-top"><div><span class="tag" data-i="licensed">CLDR · Unicode-3.0</span><h2 id="dict-count">—</h2><p id="dict-source" class="muted small"></p></div><label class="secondary file-label"><span data-i="import_dict">Импорт словаря CSV</span><input id="dict-file" type="file" accept=".csv"></label><button id="reset-dict" class="secondary" hidden data-i="reset_dict">Встроенный словарь</button></div><form id="dict-form" class="search"><label for="query" class="sr-only" data-i="search">Поиск</label><input id="query" placeholder="Кыргызстан / Russia / English"><label for="search-lang" class="sr-only">Language</label><select id="search-lang"><option value="auto">Auto</option><option value="ky">KY</option><option value="ru">RU</option><option value="en">EN</option></select><button class="primary" data-i="search">Найти</button></form><div class="dictionary-controls"><label for="dict-category" data-i="category">Категория</label><select id="dict-category"><option value="" data-i="all_categories">Все категории</option></select></div>
+<div class="quick-terms" aria-label="Suggested queries"><button type="button" data-query="алма">🍎 Алма</button><button type="button" data-query="ит">🐕 Ит</button><button type="button" data-query="house">🏠 House</button><button type="button" data-query="book">📖 Book</button><button type="button" data-query="Кыргызстан">Кыргызстан</button></div>
+<p class="small muted" data-i="dictionary_notice">Названия объектов, животных, продуктов, языков и символов из CLDR. Не все значения слов; данные ещё не проверены командой TilKit.</p><div id="dict-error" role="alert" class="error" hidden></div></div>
+  <div class="panel result-panel"><div class="table-head"><h2 data-i="matches">Результаты поиска</h2><span class="muted small" id="match-count"></span></div><div class="table-scroll"><table><thead><tr><th>Кыргызча</th><th>Русский</th><th>English</th><th data-i="source">Источник / лицензия</th></tr></thead><tbody id="dictionary-results"></tbody></table></div><p class="empty" id="dict-empty" data-i="dict_prompt">Введите слово или название.</p><div class="pagination"><button id="dict-prev" class="secondary" data-i="prev" disabled>Назад</button><span id="dict-page" class="muted small"></span><button id="dict-next" class="secondary" data-i="next" disabled>Далее</button></div></div>
+</section>
+<section id="docs" class="page" hidden>
+  <div class="heading"><div><h1 data-i="docs_title">Документация</h1><p data-i="docs_desc">Локальная библиотека для подготовки многоязычных датасетов.</p></div></div>
+  <div class="panel prose"><h2 data-i="quick">Быстрый старт</h2><p data-i="quick_desc">Запустите Studio или используйте библиотеку Python и CLI. Python 3.11+; без API-ключей.</p><pre>python run.py
+python -m pip install .
+tilkit clean examples/sample.jsonl --output clean.jsonl --report report.json
+tilkit dictionary lookup "Кыргызстан" --language ky</pre><h2 data-i="privacy_title">Приватность и данные</h2><p data-i="privacy_desc">Приложение работает на localhost. Входные файлы не сохраняются и не отправляются внешним сервисам. Изменения отображаются отдельно; дубликаты удаляются только по выбору.</p><h2 data-i="license_title">Лицензии</h2><p data-i="license_desc">Исходный код TilKit — MIT. Встроенная терминология CLDR — Unicode-3.0; права на импортируемые данные проверяет пользователь.</p><p><a href="https://cldr.unicode.org/" target="_blank" rel="noopener noreferrer">Unicode CLDR</a> · <a href="https://unicode.org/license.html" target="_blank" rel="noopener noreferrer">Unicode License</a> · <a href="https://github.com/RenaT0s-pixel" target="_blank" rel="noopener noreferrer">Renat / GitHub</a></p><h2 data-i="limits_title">Ограничения beta</h2><p data-i="limits_desc">TXT, CSV, JSONL до 10 MiB и 100 000 записей. Нет машинного перевода или исправления орфографии. Похожий текст не считается дубликатом.</p></div>
+</section>
+</main></div>
+</body></html>

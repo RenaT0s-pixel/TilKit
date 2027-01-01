@@ -1,0 +1,57 @@
+{
+  "schema_version": "3",
+  "tilkit_version": "0.1.0b5",
+  "input_rows": 1222,
+  "processed_rows": 1222,
+  "invalid_rows": 0,
+  "changed_rows": 4,
+  "flagged_rows": 16,
+  "empty_rows": 0,
+  "duplicate_groups": 7,
+  "duplicate_candidates": 9,
+  "near_duplicate_groups": 0,
+  "protected_duplicates": 0,
+  "removed_rows": 0,
+  "output_rows": 1222,
+  "uncertain_language_rows": 35,
+  "uncertain_language_preserved": 0,
+  "settings": {
+    "normalize_nfc": true,
+    "collapse_spaces": true,
+    "drop_empty": false,
+    "drop_duplicates": false,
+    "drop_conflicting_duplicates": false,
+    "compare_fields": null,
+    "infer_identifier_fields": false,
+    "fix_homoglyphs": false,
+    "language_filter": null,
+    "language_filter_strict": false,
+    "skip_invalid": false,
+    "strip_html": false,
+    "mask_pii": false,
+    "min_chars": null,
+    "max_chars": null,
+    "min_words": null,
+    "near_duplicates": false,
+    "normalize_newlines": true
+  },
+  "text_column": "text",
+  "metadata_field": "_tilkit",
+  "compare_fields_used": [
+    "sent_id",
+    "language",
+    "split",
+    "source",
+    "license",
+    "attribution"
+  ],
+  "ignored_identifier_fields": [
+    "id"
+  ],
+  "identifier_warnings": [],
+  "identifier_candidates": [
+    "sent_id"
+  ],
+  "processing_backend": "memory",
+  "language_filter_status": "not_requested"
+}

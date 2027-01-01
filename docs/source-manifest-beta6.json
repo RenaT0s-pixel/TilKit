@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "kaikki": {
+    "en": {
+      "filename": "kaikki.org-dictionary-Kyrgyz.jsonl",
+      "bytes": 27491791,
+      "sha256": "1d9ccd82e6ac3215a77806be47b933a209a8cc087353576f92ccc43cc022859c",
+      "sense_rows": 4603,
+      "source_senses": 4614,
+      "entry_types": {
+        "definition": 3356,
+        "form_of": 1247
+      },
+      "normalized_headwords": 3939,
+      "license": "CC-BY-SA-4.0",
+      "status": "bundled_lexical_entries_unreviewed"
+    },
+    "ru": {
+      "filename": "kaikki.org-dictionary-Киргизский.jsonl",
+      "bytes": 5117414,
+      "sha256": "698c710d9fb76c16c27cc8e5265611a82d8aa3a49a1c3c2e5bef9bb3a765aaef",
+      "sense_rows": 4090,
+      "source_senses": 4090,
+      "entry_types": {
+        "definition": 2993,
+        "loanword_gloss": 1094,
+        "form_of": 3
+      },
+      "normalized_headwords": 3756,
+      "license": "CC-BY-SA-4.0",
+      "status": "bundled_lexical_entries_unreviewed"
+    },
+    "combined": {
+      "sense_rows": 8693,
+      "source_senses": 8704,
+      "distinct_normalized_headwords": 6747,
+      "headwords_in_both_editions": 948,
+      "aligned_translations_created": 0,
+      "merged_display_duplicates": 11
+    },
+    "merged_senses": [
+      {
+        "kept_id": "kaikki-en-en-ё-ky-character-5LDUIW4H",
+        "merged": {
+          "id": "kaikki-en-en-Ё-ky-character-5LDUIW4H",
+          "ky": "Ё",
+          "sense_id": "en-Ё-ky-character-5LDUIW4H",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%81#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The seventh letter of the Kyrgyz alphabet, called ё (yo) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-а-ky-character-vZ95lT6e",
+        "merged": {
+          "id": "kaikki-en-en-А-ky-character-vZ95lT6e",
+          "ky": "А",
+          "sense_id": "en-А-ky-character-vZ95lT6e",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%90#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The first letter of the Kyrgyz alphabet, called а (a) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-б-ky-character-50aLZM2g",
+        "merged": {
+          "id": "kaikki-en-en-Б-ky-character-50aLZM2g",
+          "ky": "Б",
+          "sense_id": "en-Б-ky-character-50aLZM2g",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%91#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The second letter of the Kyrgyz alphabet, called бе (be) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-в-ky-character-oRmVekUz",
+        "merged": {
+          "id": "kaikki-en-en-В-ky-character-oRmVekUz",
+          "ky": "В",
+          "sense_id": "en-В-ky-character-oRmVekUz",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%92#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The third letter of the Kyrgyz alphabet, called ве (ve) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-г-ky-character-yf1AdWOZ",
+        "merged": {
+          "id": "kaikki-en-en-Г-ky-character-yf1AdWOZ",
+          "ky": "Г",
+          "sense_id": "en-Г-ky-character-yf1AdWOZ",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%93#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The fourth letter of the Kyrgyz alphabet, called ге (ge) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-д-ky-character-KRFrQBQ1",
+        "merged": {
+          "id": "kaikki-en-en-Д-ky-character-KRFrQBQ1",
+          "ky": "Д",
+          "sense_id": "en-Д-ky-character-KRFrQBQ1",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%94#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The fifth letter of the Kyrgyz alphabet, called де (de) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-е-ky-character-AxeLth2w",
+        "merged": {
+          "id": "kaikki-en-en-Е-ky-character-AxeLth2w",
+          "ky": "Е",
+          "sense_id": "en-Е-ky-character-AxeLth2w",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%95#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The sixth letter of the Kyrgyz alphabet, called е (ye) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-ж-ky-character-kspdMCGi",
+        "merged": {
+          "id": "kaikki-en-en-Ж-ky-character-kspdMCGi",
+          "ky": "Ж",
+          "sense_id": "en-Ж-ky-character-kspdMCGi",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%96#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The eighth letter of the Kyrgyz alphabet, called же (je) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-к-ky-character-hFpCaenp",
+        "merged": {
+          "id": "kaikki-en-en-К-ky-character-hFpCaenp",
+          "ky": "К",
+          "sense_id": "en-К-ky-character-hFpCaenp",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%9A#Kyrgyz",
+          "labels": "[\"letter\", \"uppercase\"]",
+          "original_gloss": "The twelfth letter of the Kyrgyz alphabet, called ка (ka) and written in the Cyrillic script."
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-квадрат-ky-noun-S6Po43Zf",
+        "merged": {
+          "id": "kaikki-en-en-квадрат-ky-noun-S6Po43Zf1",
+          "ky": "квадрат",
+          "sense_id": "en-квадрат-ky-noun-S6Po43Zf1",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82#Kyrgyz",
+          "labels": "[\"mathematics\", \"sciences\"]",
+          "original_gloss": "square"
+        }
+      },
+      {
+        "kept_id": "kaikki-en-en-чычкан-ky-noun-R8XCjK4l",
+        "merged": {
+          "id": "kaikki-en-en-чычкан-ky-noun-R8XCjK4l1",
+          "ky": "чычкан",
+          "sense_id": "en-чычкан-ky-noun-R8XCjK4l1",
+          "attribution_url": "https://en.wiktionary.org/wiki/%D1%87%D1%8B%D1%87%D0%BA%D0%B0%D0%BD#Kyrgyz",
+          "labels": "[\"computing\", \"engineering\", \"mathematics\", \"natural-sciences\", \"physical-sciences\", \"sciences\"]",
+          "original_gloss": "mouse"
+        }
+      }
+    ]
+  },
+  "ud": {
+    "filename": "UD_Kyrgyz-KTMU-master.zip",
+    "bytes": 312357,
+    "sha256": "9754e7bd337ddd516523b9e2dec00b93de8ad5bcab39c9922393dbb23a4205dd",
+    "license": "CC-BY-SA-4.0",
+    "status": "bundled_source_splits_and_deduplicated_candidates_not_training_ready",
+    "train": {
+      "rows": 1308,
+      "unique_normalized_texts": 1295,
+      "duplicate_text_rows": 13
+    },
+    "test": {
+      "rows": 1222,
+      "unique_normalized_texts": 1212,
+      "duplicate_text_rows": 10
+    },
+    "cross_split_exact_keys": 88,
+    "candidate": {
+      "train": {
+        "rows": 1158,
+        "excluded": {
+          "overlaps_test": 142,
+          "within_split_near_duplicate": 8
+        }
+      },
+      "test": {
+        "rows": 1211,
+        "excluded": {
+          "within_split_near_duplicate": 11
+        }
+      }
+    },
+    "cross_split_matched_pairs": 227,
+    "cross_split_train_ids": 142,
+    "criteria": "NFC casefold; numeric spans → <NUM>; token set Jaccard >= .7 OR normalized text containment >= 25 characters OR near-key equal"
+  },
+  "tatoeba": {
+    "en": {
+      "filename": "Пары предложений на киргизский-английский - 2026-12-31.tsv",
+      "bytes": 18746,
+      "sha256": "e3777d22b626ab40a670b564ecf2c6b19ee8fbfad84243a2d1cd7dfc16ea021e",
+      "valid_rows": 208,
+      "invalid_rows": 0,
+      "distinct_id_pairs": 208,
+      "distinct_text_pairs": 208,
+      "distinct_ky_ids": 200,
+      "status": "local_only_pending_author_attribution",
+      "license_note": "Tatoeba default CC BY 2.0 France; individual license and author not in supplied TSV"
+    },
+    "ru": {
+      "filename": "Пары предложений на киргизский-русский - 2026-12-31.tsv",
+      "bytes": 6863,
+      "sha256": "3134200dcf1f24374a6b498c53970802c32bdfb3e560b245d90128c89c3cac09",
+      "valid_rows": 57,
+      "invalid_rows": 0,
+      "distinct_id_pairs": 57,
+      "distinct_text_pairs": 57,
+      "distinct_ky_ids": 57,
+      "status": "local_only_pending_author_attribution",
+      "license_note": "Tatoeba default CC BY 2.0 France; individual license and author not in supplied TSV"
+    }
+  },
+  "manas": {
+    "filename": "kyrgyz_2019_08_12.zip",
+    "bytes": 3227687,
+    "sha256": "34a491bc71212739e9570127dc81d13b2f0fb65896f57c3c3d134d861d09827a",
+    "md5": "c2fa518f25dcc4b320ef9c1d63cff444",
+    "documents": 84,
+    "nonempty_text_lines": 124604,
+    "whitespace_words": 980243,
+    "genres": {
+      "Epic": 1,
+      "novel": 2,
+      "novelette": 1,
+      "minor epic": 2,
+      "fairy tale": 74,
+      "Minor Epic": 2,
+      "Novel": 2
+    },
+    "license": "CC-BY-NC-SA-4.0",
+    "status": "local_only_noncommercial"
+  }
+}

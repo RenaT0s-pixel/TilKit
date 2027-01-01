@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tilkit"
+dynamic = ["version"]
+description = "Local dataset preparation toolkit for Kyrgyz and multilingual text"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND Unicode-3.0 AND CC-BY-SA-4.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "src/tilkit/resources/DATA_LICENSE.md", "src/tilkit/resources/UNICODE_LICENSE.txt"]
+authors = [{name = "Renat Gafurov"}]
+dependencies = []
+
+[project.scripts]
+tilkit = "tilkit.cli:main"
+tilkit-studio = "tilkit.studio:main"
+
+[project.urls]
+Homepage = "https://github.com/RenaT0s-pixel/TilKit"
+Repository = "https://github.com/RenaT0s-pixel/TilKit"
+Issues = "https://github.com/RenaT0s-pixel/TilKit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tilkit = ["resources/*", "static/*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "tilkit.__version__"}

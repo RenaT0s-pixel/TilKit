@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "workload": "repeated",
+  "backend": "memory",
+  "rows": 300000,
+  "input_bytes": 24755890,
+  "seconds": 9.127909513000077,
+  "rows_per_second": 32866.23290609273,
+  "output_rows": 1000,
+  "peak_rss_kib_linux": 225252,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kaikki": {
+    "en": {
+      "filename": "kaikki.org-dictionary-Kyrgyz.jsonl",
+      "bytes": 27491791,
+      "sha256": "1d9ccd82e6ac3215a77806be47b933a209a8cc087353576f92ccc43cc022859c",
+      "sense_rows": 4614,
+      "normalized_headwords": 3939,
+      "license": "CC-BY-SA-4.0",
+      "status": "bundled_definitions_unreviewed"
+    },
+    "ru": {
+      "filename": "kaikki.org-dictionary-Киргизский.jsonl",
+      "bytes": 5117414,
+      "sha256": "698c710d9fb76c16c27cc8e5265611a82d8aa3a49a1c3c2e5bef9bb3a765aaef",
+      "sense_rows": 4090,
+      "normalized_headwords": 3756,
+      "license": "CC-BY-SA-4.0",
+      "status": "bundled_definitions_unreviewed"
+    },
+    "combined": {
+      "sense_rows": 8704,
+      "distinct_normalized_headwords": 6747,
+      "headwords_in_both_editions": 948,
+      "aligned_translations_created": 0
+    }
+  },
+  "ud": {
+    "filename": "UD_Kyrgyz-KTMU-master.zip",
+    "bytes": 312357,
+    "sha256": "9754e7bd337ddd516523b9e2dec00b93de8ad5bcab39c9922393dbb23a4205dd",
+    "license": "CC-BY-SA-4.0",
+    "status": "bundled_source_splits_and_deduplicated_candidates_not_training_ready",
+    "train": {
+      "rows": 1308,
+      "unique_normalized_texts": 1295,
+      "duplicate_text_rows": 13
+    },
+    "test": {
+      "rows": 1222,
+      "unique_normalized_texts": 1212,
+      "duplicate_text_rows": 10
+    },
+    "cross_split_exact_keys": 88,
+    "candidate": {
+      "train": {
+        "rows": 1207,
+        "excluded": {
+          "within_split_near_duplicate": 12,
+          "overlaps_test": 89
+        }
+      },
+      "test": {
+        "rows": 1211,
+        "excluded": {
+          "within_split_near_duplicate": 11
+        }
+      }
+    }
+  },
+  "tatoeba": {
+    "en": {
+      "filename": "Пары предложений на киргизский-английский - 2026-12-31.tsv",
+      "bytes": 18746,
+      "sha256": "e3777d22b626ab40a670b564ecf2c6b19ee8fbfad84243a2d1cd7dfc16ea021e",
+      "valid_rows": 208,
+      "invalid_rows": 0,
+      "distinct_id_pairs": 208,
+      "distinct_text_pairs": 208,
+      "distinct_ky_ids": 200,
+      "status": "local_only_pending_author_attribution",
+      "license_note": "Tatoeba default CC BY 2.0 France; individual license and author not in supplied TSV"
+    },
+    "ru": {
+      "filename": "Пары предложений на киргизский-русский - 2026-12-31.tsv",
+      "bytes": 6863,
+      "sha256": "3134200dcf1f24374a6b498c53970802c32bdfb3e560b245d90128c89c3cac09",
+      "valid_rows": 57,
+      "invalid_rows": 0,
+      "distinct_id_pairs": 57,
+      "distinct_text_pairs": 57,
+      "distinct_ky_ids": 57,
+      "status": "local_only_pending_author_attribution",
+      "license_note": "Tatoeba default CC BY 2.0 France; individual license and author not in supplied TSV"
+    }
+  },
+  "manas": {
+    "filename": "kyrgyz_2019_08_12.zip",
+    "bytes": 3227687,
+    "sha256": "34a491bc71212739e9570127dc81d13b2f0fb65896f57c3c3d134d861d09827a",
+    "md5": "c2fa518f25dcc4b320ef9c1d63cff444",
+    "documents": 84,
+    "nonempty_text_lines": 124604,
+    "whitespace_words": 980243,
+    "genres": {
+      "Epic": 1,
+      "novel": 2,
+      "novelette": 1,
+      "minor epic": 2,
+      "fairy tale": 74,
+      "Minor Epic": 2,
+      "Novel": 2
+    },
+    "license": "CC-BY-NC-SA-4.0",
+    "status": "local_only_noncommercial"
+  }
+}

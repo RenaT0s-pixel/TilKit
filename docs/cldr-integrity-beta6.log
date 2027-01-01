@@ -1,0 +1,4 @@
+src/tilkit/resources/dictionary.csv: OK
+scripts/upstream/en.xml: OK
+scripts/upstream/ky.xml: OK
+scripts/upstream/ru.xml: OK

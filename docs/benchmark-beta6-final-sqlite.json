@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "workload": "recombined",
+  "backend": "sqlite",
+  "rows": 300000,
+  "input_bytes": 90636561,
+  "seconds": 40.999494426999945,
+  "rows_per_second": 7317.163399030525,
+  "output_rows": 300000,
+  "peak_rss_kib_linux": 110644,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}
