@@ -219,7 +219,7 @@ class StreamingTests(unittest.TestCase):
             src.write_text("I learn Kyrgyz\nМен кыргыз тилин үйрөнөм\n",encoding="utf-8")
             run=run_cli("clean",src,"--output",out,"--language-filter","ky")
             self.assertEqual(run.returncode,0,run.stderr)
-            self.assertEqual(out.read_text().strip(),"Мен кыргыз тилин үйрөнөм")
+            self.assertEqual(out.read_text(encoding="utf-8").strip(),"Мен кыргыз тилин үйрөнөм")
             self.assertIn(__version__,run_cli("--version").stdout)
 
 class SourceIntegrityTests(unittest.TestCase):
